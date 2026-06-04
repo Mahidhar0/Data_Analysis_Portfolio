@@ -4,7 +4,7 @@ This document details the statistical methodologies, machine learning designs, a
 
 ---
 
-## 🏪 Domain 1: Retail Sales & Operations Analysis
+## Domain 1: Retail Sales & Operations Analysis
 
 ### Statistical Methodology
 * **Analysis of Variance (ANOVA)**:
@@ -26,7 +26,7 @@ This document details the statistical methodologies, machine learning designs, a
 
 ---
 
-## 🏥 Domain 2: Clinical Metrics & Hospital Readmissions
+## Domain 2: Clinical Metrics & Hospital Readmissions
 
 ### Statistical Methodology
 * **Chi-Square Test of Independence**:
@@ -45,7 +45,7 @@ This document details the statistical methodologies, machine learning designs, a
 
 ---
 
-## ⚽ Domain 3: Football Sports Performance & Tactical Stats
+## Domain 3: Football Sports Performance & Tactical Stats
 
 ### Statistical Methodology
 * **Two-Sample T-Test on Scores**:
@@ -63,7 +63,7 @@ This document details the statistical methodologies, machine learning designs, a
 
 ---
 
-## 📈 Domain 4: Quantitative Stock Markets & Sector Risks
+## Domain 4: Quantitative Stock Markets & Sector Risks
 
 ### Statistical Methodology
 * **One-Sample T-Test on Daily Returns**:
@@ -84,7 +84,7 @@ This document details the statistical methodologies, machine learning designs, a
 
 ---
 
-## 🛒 Domain 5: E-commerce Conversions & Customer Journeys
+## Domain 5: E-commerce Conversions & Customer Journeys
 
 ### Statistical Methodology
 * **Chi-Square Referrer Test**:
