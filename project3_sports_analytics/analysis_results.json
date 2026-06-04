@@ -1,0 +1,12 @@
+{
+    "home_win_rate": 42.857142857142854,
+    "avg_home_goals": 1.4821428571428572,
+    "avg_away_goals": 1.1428571428571428,
+    "t_stat_goals": 5.060070476584432,
+    "p_val_goals": 4.828411295129526e-07,
+    "ml_win_acc": 0.5652173913043478,
+    "top_rating_player": "Player 13",
+    "top_rating_score": 7.4696428571428575,
+    "top_goalscorer": "Player 12",
+    "top_goals_count": 20
+}

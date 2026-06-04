@@ -1,0 +1,17 @@
+{
+    "conversion_rate": 4.93,
+    "cart_to_purchase": 28.855721393034827,
+    "total_transactions": 986,
+    "total_sales_value": 8990854.129999999,
+    "avg_pages_viewed": 4.2507,
+    "avg_time_spent": 332.7236,
+    "chi2_stat_referrer": 156.98427635613254,
+    "chi2_p_referrer": 6.480696678280958e-33,
+    "best_referrer": "Email Newsletter",
+    "best_referrer_rate": 9.224730127576054,
+    "segment_counts": {
+        "Regular Shoppers (Loyal, Mid-Tier)": 1907,
+        "At Risk (Lapsed, Low Spend)": 1782,
+        "Champions (High Value, Active)": 287
+    }
+}

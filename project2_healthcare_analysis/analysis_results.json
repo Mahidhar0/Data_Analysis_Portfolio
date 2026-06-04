@@ -1,0 +1,20 @@
+{
+    "avg_cost": 170362.668376,
+    "readmission_rate": 10.073333333333332,
+    "avg_satisfaction": 4.239013333333333,
+    "telemed_impact_readmit": {
+        "0": 0.12212468052005779,
+        "1": 0.06865522412931178
+    },
+    "satisfaction_by_dept": {
+        "Cardiology": 4.184196547144754,
+        "General Medicine": 3.9635444486837086,
+        "Oncology": 4.246430155210644,
+        "Pediatrics": 4.676056714820759
+    },
+    "avg_los": 5.5392,
+    "chi2_stat": 113.03617536091026,
+    "chi2_p": 2.1187373675594053e-26,
+    "ml_accuracy": 0.896,
+    "ml_roc_auc": 0.5897853231837606
+}

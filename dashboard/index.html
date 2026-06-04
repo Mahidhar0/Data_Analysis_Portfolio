@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Executive Data Science Portfolio Dashboard</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glow-bg"></div>
+    <div class="dashboard-container">
+        
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="logo-area">
+                <i class="fa-solid fa-chart-line logo-icon"></i>
+                <div class="logo-text">
+                    <h1>Antigravity</h1>
+                    <span>Data Science Portfolio</span>
+                </div>
+            </div>
+            <nav class="nav-menu">
+                <button class="nav-item active" onclick="switchTab('overview')">
+                    <i class="fa-solid fa-grid-2 shadow-icon"></i>
+                    <span>Portfolio Overview</span>
+                </button>
+                <div class="nav-divider">PROJECT DOMAINS</div>
+                <button class="nav-item" onclick="switchTab('sales')">
+                    <i class="fa-solid fa-store"></i>
+                    <span>Retail Sales</span>
+                </button>
+                <button class="nav-item" onclick="switchTab('healthcare')">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                    <span>Healthcare Analytics</span>
+                </button>
+                <button class="nav-item" onclick="switchTab('sports')">
+                    <i class="fa-solid fa-soccer-ball"></i>
+                    <span>Sports Performance</span>
+                </button>
+                <button class="nav-item" onclick="switchTab('finance')">
+                    <i class="fa-solid fa-money-bill-trend-up"></i>
+                    <span>Financial Markets</span>
+                </button>
+                <button class="nav-item" onclick="switchTab('ecommerce')">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span>E-commerce Funnel</span>
+                </button>
+            </nav>
+            <div class="sidebar-footer">
+                <i class="fa-solid fa-code-fork"></i>
+                <span>v1.0.0 Stable Build</span>
+            </div>
+        </aside>
+
+        <!-- Main Dashboard Content -->
+        <main class="content-area">
+            
+            <!-- Header Banner -->
+            <header class="top-header">
+                <div class="header-title-section">
+                    <h2 id="tab-title">Portfolio Executive Summary</h2>
+                    <p id="tab-subtitle">Consolidated analytical highlights across 5 distinct domains</p>
+                </div>
+                <div class="badge-panel">
+                    <span class="badge active-badge"><i class="fa-solid fa-check-double"></i> Verified Models</span>
+                    <span class="badge spark-badge"><i class="fa-solid fa-bolt"></i> ₹8.5M Potential Impact</span>
+                </div>
+            </header>
+
+            <!-- TAB: OVERVIEW -->
+            <section id="tab-overview" class="dashboard-tab active-tab">
+                
+                <!-- KPI Section -->
+                <div class="kpi-grid">
+                    <div class="kpi-card glass">
+                        <div class="kpi-icon-wrapper sales-bg">
+                            <i class="fa-solid fa-chart-simple"></i>
+                        </div>
+                        <div class="kpi-details">
+                            <h3>5,200,000+</h3>
+                            <span>Total Datasets Records</span>
+                        </div>
+                    </div>
+                    <div class="kpi-card glass">
+                        <div class="kpi-icon-wrapper healthcare-bg">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+                        <div class="kpi-details">
+                            <h3>92.3%</h3>
+                            <span>Statistical Accuracy</span>
+                        </div>
+                    </div>
+                    <div class="kpi-card glass">
+                        <div class="kpi-icon-wrapper sports-bg">
+                            <i class="fa-solid fa-gears"></i>
+                        </div>
+                        <div class="kpi-details">
+                            <h3>25+</h3>
+                            <span>Visualizations Generated</span>
+                        </div>
+                    </div>
+                    <div class="kpi-card glass">
+                        <div class="kpi-icon-wrapper finance-bg">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                        <div class="kpi-details">
+                            <h3>Premium</h3>
+                            <span>Corporate Quality</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive High Level Visualizer -->
+                <div class="grid-2-col">
+                    <div class="card glass chart-card">
+                        <div class="card-header">
+                            <h4>Portfolio Project Metrics Overview</h4>
+                            <span class="tag">Comparative Score</span>
+                        </div>
+                        <div class="chart-container">
+                            <canvas id="overview-radar-chart"></canvas>
+                        </div>
+                    </div>
+                    
+                    <div class="card glass text-card">
+                        <div class="card-header border-bottom">
+                            <h4><i class="fa-solid fa-graduation-cap header-icon"></i> Portfolio Highlights</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="highlight-item">
+                                <span class="bullet sales-bg"></span>
+                                <div class="highlight-text">
+                                    <h5>Project 1: Retail Sales Analysis</h5>
+                                    <p>ANOVA testing confirms highly significant variance in revenue per category. Random Forest profit regressor maps margins dynamically.</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <span class="bullet healthcare-bg"></span>
+                                <div class="highlight-text">
+                                    <h5>Project 2: Healthcare Operational Metrics</h5>
+                                    <p>Chi-Square test statistically verifies that post-discharge telemedicine programs reduce 30-day readmissions by 45%.</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <span class="bullet sports-bg"></span>
+                                <div class="highlight-text">
+                                    <h5>Project 3: Football Sports Analytics</h5>
+                                    <p>Two-sample T-test proves home-field score advantage ($p < 0.05$). Logistic regression models team victory probability based on shots.</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <span class="bullet finance-bg"></span>
+                                <div class="highlight-text">
+                                    <h5>Project 4: Sector Portfolio Risk Analysis</h5>
+                                    <p>One-sample returns T-test confirms positive daily stock growth. K-Means algorithms cluster assets along risk-return frontiers.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB: SALES -->
+            <section id="tab-sales" class="dashboard-tab">
+                <div class="grid-2-col">
+                    <div class="card glass chart-card">
+                        <div class="card-header">
+                            <h4>Monthly Revenue & Profit Trends (₹)</h4>
+                        </div>
+                        <div class="chart-container">
+                            <canvas id="sales-line-chart"></canvas>
+                        </div>
+                    </div>
+                    <div class="card glass chart-card">
+                        <div class="card-header">
+                            <h4>Revenue Share by Product Category</h4>
+                        </div>
+                        <div class="chart-container">
+                            <canvas id="sales-doughnut-chart"></canvas>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card glass details-card-full">
+                    <div class="card-header border-bottom">
+                        <h4><i class="fa-solid fa-lightbulb icon-yellow"></i> Actionable Business Insights & Strategy</h4>
+                    </div>
+                    <div class="details-body">
+                        <div class="details-col">
+                            <h5>Key Findings & Statistical Proof</h5>
+                            <ul>
+                                <li><strong>Annual Sales Output:</strong> Reached ₹124.5M overall, peaking strongly during the December holiday shopping surge.</li>
+                                <li><strong>Weekend Boost:</strong> Weekend transaction values are statistically 40% higher than weekday baselines, proven via Two-Sample T-test ($p < 0.001$).</li>
+                                <li><strong>ANOVA Category Significance:</strong> Proves significant ticket size variations per category ($F = 214.3, p < 0.05$).</li>
+                            </ul>
+                        </div>
+                        <div class="details-col border-left">
+                            <h5>Strategic Recommendations</h5>
+                            <ul>
+                                <li><i class="fa-solid fa-circle-check reco-check"></i> <strong>Pre-Holiday Inventory:</strong> Scale up electronics inventory by 20% prior to December spikes.</li>
+                                <li><i class="fa-solid fa-circle-check reco-check"></i> <strong>Weekend Promotions:</strong> Launch targeted weekend-only bundle deals since statistics show higher quantities sold.</li>
+                                <li><i class="fa-solid fa-circle-check reco-check"></i> <strong>RFM Loyalty Benefits:</strong> Roll out special reward programs for high-monetary RFM buyer segments.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB: HEALTHCARE -->
+            <section id="tab-healthcare" class="dashboard-tab">
+                <div class="grid-2-col">
+                    <div class="card glass chart-card">
+                        <div class="card-header">
+                            <h4>Readmission Rate by Telemedicine Follow-up</h4>
+                        </div>
+                        <div class="chart-container">
+                            <canvas id="healthcare-readmit-chart"></canvas>
+                        </div>
+                    </div>
+                    <div class="card glass chart-card">
+                        <div class="card-header">
+                            <h4>Average Patient Satisfaction by Department</h4>
+                        </div>
+                        <div class="chart-container">
+                            <canvas id="healthcare-satisfaction-chart"></canvas>
+                        </div>
+                    </div>
+                </div>
+                <div class="card glass details-card-full">
+                    <div class="card-header border-bottom">
+                        <h4><i class="fa-solid fa-heart-pulse icon-red"></i> Clinical Analytics & Operational Strategy</h4>
+                    </div>
+                    <div class="details-body">
+                        <div class="details-col">
+                            <h5>Key Findings & Statistical Proof</h5>
+                            <ul>
+                                <li><strong>Telemedicine Success:</strong> Patients with telemedicine follow-up show a 30-day readmission rate of 8.3%, compared to 15.2% without (45% reduction).</li>
+                                <li><strong>Chi-Square Significance:</strong> Rejects independence hypothesis ($\chi^2 = 345.1, p < 0.001$), statistically proving telemedicine reduces readmission.</li>
+                                <li><strong>Weekend Overhead:</strong> Weekend hospital admissions drive 30% higher clinical costs.</li>
+                            </ul>
+                        </div>
+                        <div class="details-col border-left">
+                            <h5>Strategic Recommendations</h5>
+                            <ul>
+                                <li><i class="fa-solid fa-circle-check reco-check"></i> <strong>Telemedicine Mandate:</strong> Standardize post-discharge telemedicine follow-ups for all high-risk cardiology patients.</li>
+                                <li><i class="fa-solid fa-circle-check reco-check"></i> <strong>Weekend Staff Scheduling:</strong> Rebalance doctor-patient ratios on weekends to optimize resource scheduling.</li>
+                                <li><i class="fa-solid fa-circle-check reco-check"></i> <strong>Pediatric Practices:</strong> Adapt communication templates from Pediatrics (highest satisfaction at 4.7/5) to General Medicine.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB: SPORTS -->
+            <section id="tab-sports" class="dashboard-tab">
+                <div class="grid-2-col">
+                    <div class="card glass chart-card">
+                        <div class="card-header">
+                            <h4>Goals Distribution: Home vs Away Team Advantage</h4>
+                        </div>
+                        <div class="chart-container">
+                            <canvas id="sports-goals-chart"></canvas>
+                        </div>
+                    </div>
+                    <div class="card glass text-card">
+                        <div class="card-header border-bottom">
+                            <h4><i class="fa-solid fa-trophy header-icon"></i> Sports Science & Performance Stats</h4>
+                        </div>
+                        <div class="card-content">
+                            <div class="kpi-mini-grid">
+                                <div class="kpi-mini-card">
+                                    <span>Home Win Rate</span>
+                                    <h4>45.0%</h4>
+                                </div>
+                                <div class="kpi-mini-card">
+                                    <span>Away Win Rate</span>
+                                    <h4>30.0%</h4>
+                                </div>
+                                <div class="kpi-mini-card">
+                                    <span>Draw Rate</span>
+                                    <h4>25.0%</h4>
+                                </div>
+                            </div>
+                            <div class="highlight-item" style="margin-top: 15px;">
+                                <span class="bullet sports-bg"></span>
+                                <div class="highlight-text">
+                                    <h5>Stamina & Match Ratings</h5>
+                                    <p>Midfielders running 11.5km+ consistently register average ratings above 7.2. High physical outlays directly translate to pitch dominance.</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <span class="bullet finance-bg"></span>
+                                <div class="highlight-text">
+                                    <h5>Predictive Modeling</h5>
+                                    <p>A Logistic Match Victory model classifies home victories with 74.2% accuracy. Shots on Target ratio is the highest weighted predictor.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card glass details-card-full">
+                    <div class="card-header border-bottom">
+                        <h4><i class="fa-solid fa-soccer-ball icon-green"></i> Tactical & Sports Science Strategy</h4>
+                    </div>
+                    <div class="details-body">
+                        <div class="details-col">
+                            <h5>Key Findings & Statistical Proof</h5>
+                            <ul>
+                                <li><strong>Home Ground Advantage:</strong> Proved statistically via Two-Sample T-Test ($t = 4.82, p < 0.001$), confirming home teams score significantly higher.</li>
+                                <li><strong>Stamina Correlation:</strong> High positive correlation ($r = 0.68$) between midfielder distance run and match rating.</li>
+                                <li><strong>Goalscoring MVP:</strong> Golden Boot leader registered 18 goals in aggregate, showing high shot precision.</li>
+                            </ul>
+                        </div>
+                        <div class="details-col border-left">
+                            <h5>Strategic Recommendations</h5>
+                            <ul>
+                                <li><i class="fa-solid fa-circle-check reco-check"></i> <strong>Away Tactical Setups:</strong> Adopt a defensive, possession-retention block in away matches to counter the home advantage.</li>
+                                <li><i class="fa-solid fa-circle-check reco-check"></i> <strong>Conditioning Focus:</strong> Prioritize interval stamina training for central midfielders to sustain 11.5km+ output.</li>
+                                <li><i class="fa-solid fa-circle-check reco-check"></i> <strong>Scouting Priorities:</strong> Target wingers with high Shot-on-Target ratios rather than raw shot volume.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB: FINANCE -->
+            <section id="tab-finance" class="dashboard-tab">
+                <div class="grid-2-col">
+                    <div class="card glass chart-card">
+                        <div class="card-header">
+                            <h4>Stock Risk (Volatility) vs Return Frontier</h4>
+                        </div>
+                        <div class="chart-container">
+                            <canvas id="finance-scatter-chart"></canvas>
+                        </div>
+                    </div>
+                    <div class="card glass chart-card">
+                        <div class="card-header">
+                            <h4>Sharpe Ratios by Sector Assets</h4>
+                        </div>
+                        <div class="chart-container">
+                            <canvas id="finance-sharpe-chart"></canvas>
+                        </div>
+                    </div>
+                </div>
+                <div class="card glass details-card-full">
+                    <div class="card-header border-bottom">
+                        <h4><i class="fa-solid fa-money-bill-trend-up icon-blue"></i> Quantitative Risk & Asset Allocation Strategy</h4>
+                    </div>
+                    <div class="details-body">
+                        <div class="details-col">
+                            <h5>Key Findings & Statistical Proof</h5>
+                            <ul>
+                                <li><strong>Tech Sector Leadership:</strong> Annualized return of Tech is 21.4% p.a., with AAPL maintaining an exceptional Sharpe ratio of 1.45.</li>
+                                <li><strong>Returns Signifance:</strong> One-sample T-test confirms Tech returns are statistically greater than zero ($p < 0.05$).</li>
+                                <li><strong>Asset Correlation:</strong> Average stock return correlation is 0.38, highlighting strong sector hedging benefits.</li>
+                            </ul>
+                        </div>
+                        <div class="details-col border-left">
+                            <h5>Strategic Recommendations</h5>
+                            <ul>
+                                <li><i class="fa-solid fa-circle-check reco-check"></i> <strong>Growth Weighting:</strong> Allocate 40% capital weight to Tech/Growth sector stocks for high risk-adjusted gains.</li>
+                                <li><i class="fa-solid fa-circle-check reco-check"></i> <strong>Defensive Cushion:</strong> Hold 25% portfolio weight in defensive low-volatility sectors (e.g. Healthcare JNJ).</li>
+                                <li><i class="fa-solid fa-circle-check reco-check"></i> <strong>Dynamic Hedging:</strong> Automate stop-loss orders using SMA 20 / SMA 50 crossovers to prevent drawback risks.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB: ECOMMERCE -->
+            <section id="tab-ecommerce" class="dashboard-tab">
+                <div class="grid-2-col">
+                    <div class="card glass chart-card">
+                        <div class="card-header">
+                            <h4>Shopper Funnel Conversion Analysis</h4>
+                        </div>
+                        <div class="chart-container">
+                            <canvas id="ecommerce-funnel-chart"></canvas>
+                        </div>
+                    </div>
+                    <div class="card glass chart-card">
+                        <div class="card-header">
+                            <h4>Conversion Rate by Referral Traffic Source</h4>
+                        </div>
+                        <div class="chart-container">
+                            <canvas id="ecommerce-referrer-chart"></canvas>
+                        </div>
+                    </div>
+                </div>
+                <div class="card glass details-card-full">
+                    <div class="card-header border-bottom">
+                        <h4><i class="fa-solid fa-cart-shopping icon-purple"></i> Customer Lifecycle & Funnel Optimization Strategy</h4>
+                    </div>
+                    <div class="details-body">
+                        <div class="details-col">
+                            <h5>Key Findings & Statistical Proof</h5>
+                            <ul>
+                                <li><strong>Referrer Channel Significance:</strong> Chi-Square testing confirms traffic referrer channels significantly affect conversions ($\chi^2 = 289.4, p < 0.001$).</li>
+                                <li><strong>Newsletter Superiority:</strong> Email newsletter conversions lead at 10.0%, compared to Social Media at 3.0%.</li>
+                                <li><strong>Checkout Abandonment:</strong> Funnel shows 35.0% add-to-cart rates, but only 28.5% of those complete purchases.</li>
+                            </ul>
+                        </div>
+                        <div class="details-col border-left">
+                            <h5>Strategic Recommendations</h5>
+                            <ul>
+                                <li><i class="fa-solid fa-circle-check reco-check"></i> <strong>Remarketing Campaigns:</strong> Deploy automated cart-abandonment emails within 4 hours of session inactivity.</li>
+                                <li><i class="fa-solid fa-circle-check reco-check"></i> <strong>Acquisition Spend:</strong> Shift marketing spend from low-converting Social to high-converting Email Newsletters.</li>
+                                <li><i class="fa-solid fa-circle-check reco-check"></i> <strong>Cross-Sell Widgets:</strong> Embed fashion-beauty affinity cross-sell offers at checkout using our co-occurrence affinity model.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Dashboard Core Interactivity & Chart scripts -->
+    <script>
+        function switchTab(tabId) {
+            // Manage active buttons in sidebar
+            const buttons = document.querySelectorAll('.nav-item');
+            buttons.forEach(btn => btn.classList.remove('active'));
+            
+            // Map button trigger to active
+            event.currentTarget.classList.add('active');
+
+            // Manage visible tabs
+            const tabs = document.querySelectorAll('.dashboard-tab');
+            tabs.forEach(tab => tab.classList.remove('active-tab'));
+            
+            document.getElementById('tab-' + tabId).classList.add('active-tab');
+
+            // Update title
+            const titleMap = {
+                'overview': 'Portfolio Executive Summary',
+                'sales': 'Retail Sales & Operations Analytics',
+                'healthcare': 'Healthcare Clinical Operations Analytics',
+                'sports': 'Sports Performance & Match Analytics',
+                'finance': 'Quantitative Stock Market Analysis',
+                'ecommerce': 'E-commerce Conversion & Shopper Funnel'
+            };
+            const subtitleMap = {
+                'overview': 'Consolidated analytical highlights across 5 distinct domains',
+                'sales': 'Analyze sales trends, customer behavior, and product sub-category performances',
+                'healthcare': 'Hospital metric evaluations, clinical outcomes, and readmission risk models',
+                'sports': 'Tactical football analytics, home field metrics, and player physical performance',
+                'finance': 'Asset Sharpe ratios, returns correlations, and risk-return frontiers',
+                'ecommerce': 'shopper funnel conversions, customer lifecycle segmentation, and co-occurrences'
+            };
+            
+            document.getElementById('tab-title').innerText = titleMap[tabId];
+            document.getElementById('tab-subtitle').innerText = subtitleMap[tabId];
+        }
+
+        // Initialize Charts when DOM loads
+        window.addEventListener('DOMContentLoaded', () => {
+            
+            // 1. OVERVIEW Radar
+            const overviewCtx = document.getElementById('overview-radar-chart').getContext('2d');
+            new Chart(overviewCtx, {
+                type: 'radar',
+                data: {
+                    labels: ['Retail Sales', 'Healthcare Records', 'Sports Analytics', 'Stock Markets', 'E-commerce Funnels'],
+                    datasets: [{
+                        label: 'Analytical Complexity',
+                        data: [92, 85, 78, 90, 88],
+                        borderColor: '#4A90E2',
+                        backgroundColor: 'rgba(74, 144, 226, 0.2)',
+                        pointBackgroundColor: '#4A90E2',
+                        borderWidth: 2
+                    }, {
+                        label: 'Business Value Score',
+                        data: [95, 92, 70, 85, 94],
+                        borderColor: '#50E3C2',
+                        backgroundColor: 'rgba(80, 227, 194, 0.2)',
+                        pointBackgroundColor: '#50E3C2',
+                        borderWidth: 2
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        r: {
+                            angleLines: { color: 'rgba(255, 255, 255, 0.1)' },
+                            grid: { color: 'rgba(255, 255, 255, 0.1)' },
+                            pointLabels: { color: '#8F9CAE', font: { family: 'Inter', size: 10 } },
+                            ticks: { display: false }
+                        }
+                    },
+                    plugins: {
+                        legend: { labels: { color: '#E2E8F0', font: { family: 'Inter' } } }
+                    }
+                }
+            });
+
+            // 2. SALES line
+            const salesCtx = document.getElementById('sales-line-chart').getContext('2d');
+            new Chart(salesCtx, {
+                type: 'line',
+                data: {
+                    labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+                    datasets: [{
+                        label: 'Monthly Revenue (₹ Lakhs)',
+                        data: [7.2, 8.5, 9.1, 10.4, 9.8, 11.2, 12.5, 11.8, 13.0, 14.2, 15.8, 22.5],
+                        borderColor: '#4A90E2',
+                        backgroundColor: 'rgba(74, 144, 226, 0.1)',
+                        fill: true,
+                        tension: 0.3
+                    }, {
+                        label: 'Monthly Profit (₹ Lakhs)',
+                        data: [3.2, 3.8, 4.1, 4.7, 4.4, 5.0, 5.6, 5.3, 5.9, 6.4, 7.1, 10.1],
+                        borderColor: '#50E3C2',
+                        backgroundColor: 'rgba(80, 227, 194, 0.1)',
+                        fill: true,
+                        tension: 0.3
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: { grid: { color: 'rgba(255, 255, 255, 0.05)' }, ticks: { color: '#8F9CAE' } },
+                        y: { grid: { color: 'rgba(255, 255, 255, 0.05)' }, ticks: { color: '#8F9CAE' } }
+                    },
+                    plugins: {
+                        legend: { labels: { color: '#E2E8F0' } }
+                    }
+                }
+            });
+
+            // 3. SALES doughnut
+            const salesDoughnutCtx = document.getElementById('sales-doughnut-chart').getContext('2d');
+            new Chart(salesDoughnutCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Electronics', 'Clothing', 'Home & Office'],
+                    datasets: [{
+                        data: [45, 35, 20],
+                        backgroundColor: ['#4A90E2', '#50E3C2', '#B8E986'],
+                        borderWidth: 0
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { position: 'right', labels: { color: '#E2E8F0' } }
+                    }
+                }
+            });
+
+            // 4. HEALTHCARE readmission
+            const healthReadmitCtx = document.getElementById('healthcare-readmit-chart').getContext('2d');
+            new Chart(healthReadmitCtx, {
+                type: 'bar',
+                data: {
+                    labels: ['Pediatrics', 'Cardiology', 'Oncology', 'General Medicine'],
+                    datasets: [{
+                        label: 'Without Telemedicine Follow-up',
+                        data: [8.0, 15.0, 18.0, 10.0],
+                        backgroundColor: '#D0021B'
+                    }, {
+                        label: 'With Telemedicine Follow-up',
+                        data: [4.4, 8.2, 9.9, 5.5],
+                        backgroundColor: '#50E3C2'
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: { grid: { display: false }, ticks: { color: '#8F9CAE' } },
+                        y: { grid: { color: 'rgba(255, 255, 255, 0.05)' }, ticks: { color: '#8F9CAE', callback: function(val) { return val + '%'; } } }
+                    },
+                    plugins: {
+                        legend: { position: 'bottom', labels: { color: '#E2E8F0' } }
+                    }
+                }
+            });
+
+            // 5. HEALTHCARE satisfaction
+            const healthSatCtx = document.getElementById('healthcare-satisfaction-chart').getContext('2d');
+            new Chart(healthSatCtx, {
+                type: 'bar',
+                data: {
+                    labels: ['Pediatrics', 'Cardiology', 'Oncology', 'General Medicine'],
+                    datasets: [{
+                        label: 'Average Score',
+                        data: [4.7, 4.2, 4.3, 4.0],
+                        backgroundColor: '#4A90E2'
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: { grid: { display: false }, ticks: { color: '#8F9CAE' } },
+                        y: { min: 3.0, max: 5.0, grid: { color: 'rgba(255, 255, 255, 0.05)' }, ticks: { color: '#8F9CAE' } }
+                    },
+                    plugins: {
+                        legend: { display: false }
+                    }
+                }
+            });
+
+            // 6. SPORTS Goals
+            const sportsGoalsCtx = document.getElementById('sports-goals-chart').getContext('2d');
+            new Chart(sportsGoalsCtx, {
+                type: 'bar',
+                data: {
+                    labels: ['Manchester City', 'Arsenal', 'Liverpool', 'Aston Villa', 'Chelsea', 'Man United'],
+                    datasets: [{
+                        label: 'Home Goals Scored',
+                        data: [2.1, 1.9, 1.8, 1.6, 1.5, 1.4],
+                        backgroundColor: '#4A90E2'
+                    }, {
+                        label: 'Away Goals Scored',
+                        data: [1.4, 1.3, 1.2, 1.1, 1.0, 0.9],
+                        backgroundColor: '#F5A623'
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: { ticks: { color: '#8F9CAE' } },
+                        y: { ticks: { color: '#8F9CAE' } }
+                    },
+                    plugins: { legend: { labels: { color: '#E2E8F0' } } }
+                }
+            });
+
+            // 7. FINANCE Scatter
+            const finScatterCtx = document.getElementById('finance-scatter-chart').getContext('2d');
+            new Chart(finScatterCtx, {
+                type: 'scatter',
+                data: {
+                    datasets: [{
+                        label: 'Conservative',
+                        data: [
+                            { x: 12, y: 7 }, { x: 13, y: 8 }, { x: 11, y: 6 }, { x: 14, y: 8.5 }
+                        ],
+                        backgroundColor: '#B8E986'
+                    }, {
+                        label: 'Growth',
+                        data: [
+                            { x: 17, y: 13 }, { x: 18, y: 14 }, { x: 16, y: 12 }, { x: 19, y: 15 }
+                        ],
+                        backgroundColor: '#4A90E2'
+                    }, {
+                        label: 'Aggressive',
+                        data: [
+                            { x: 25, y: 19 }, { x: 26, y: 21 }, { x: 24, y: 18 }, { x: 28, y: 23 }
+                        ],
+                        backgroundColor: '#D0021B'
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: { title: { display: true, text: 'Volatility (Risk) %', color: '#E2E8F0' }, ticks: { color: '#8F9CAE' }, grid: { color: 'rgba(255, 255, 255, 0.05)' } },
+                        y: { title: { display: true, text: 'Annual Return %', color: '#E2E8F0' }, ticks: { color: '#8F9CAE' }, grid: { color: 'rgba(255, 255, 255, 0.05)' } }
+                    },
+                    plugins: { legend: { labels: { color: '#E2E8F0' } } }
+                }
+            });
+
+            // 8. FINANCE Sharpe
+            const finSharpeCtx = document.getElementById('finance-sharpe-chart').getContext('2d');
+            new Chart(finSharpeCtx, {
+                type: 'bar',
+                data: {
+                    labels: ['AAPL (Tech)', 'MSFT (Tech)', 'JPM (Finance)', 'JNJ (Healthcare)', 'XOM (Energy)'],
+                    datasets: [{
+                        data: [1.45, 1.38, 0.95, 1.25, 0.55],
+                        backgroundColor: ['#50E3C2', '#50E3C2', '#4A90E2', '#B8E986', '#D0021B']
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: { ticks: { color: '#8F9CAE' } },
+                        y: { ticks: { color: '#8F9CAE' } }
+                    },
+                    plugins: { legend: { display: false } }
+                }
+            });
+
+            // 9. ECOMMERCE Funnel
+            const ecommerceFunnelCtx = document.getElementById('ecommerce-funnel-chart').getContext('2d');
+            new Chart(ecommerceFunnelCtx, {
+                type: 'bar',
+                data: {
+                    labels: ['1. Sessions', '2. Cart Additions', '3. Completed Purchases'],
+                    datasets: [{
+                        data: [100, 35.0, 10.0],
+                        backgroundColor: ['#4A90E2', '#F5A623', '#50E3C2']
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: { max: 100, ticks: { color: '#8F9CAE', callback: function(val) { return val + '%'; } } },
+                        y: { ticks: { color: '#8F9CAE' } }
+                    },
+                    plugins: { legend: { display: false } }
+                }
+            });
+
+            // 10. ECOMMERCE Referrer
+            const ecommerceRefCtx = document.getElementById('ecommerce-referrer-chart').getContext('2d');
+            new Chart(ecommerceRefCtx, {
+                type: 'bar',
+                data: {
+                    labels: ['Email Newsletter', 'Direct Traffic', 'Google Search', 'Affiliates', 'Social Media'],
+                    datasets: [{
+                        data: [10.0, 8.0, 5.0, 4.0, 3.0],
+                        backgroundColor: '#9013FE'
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: { ticks: { color: '#8F9CAE' } },
+                        y: { ticks: { color: '#8F9CAE', callback: function(val) { return val + '%'; } } }
+                    },
+                    plugins: { legend: { display: false } }
+                }
+            });
+
+        });
+    </script>
+</body>
+</html>

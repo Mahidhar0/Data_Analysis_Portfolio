@@ -1,0 +1,26 @@
+{
+    "total_revenue": 350608870.0,
+    "total_profit": 144031145.0,
+    "total_orders": 20000,
+    "avg_transaction": 17530.4435,
+    "retention_rate": 99.13188647746244,
+    "categories_share": {
+        "Clothing": 28068180.0,
+        "Electronics": 283040025.0,
+        "Home & Office": 39500665.0
+    },
+    "best_category": "Electronics",
+    "december_sales": 33761100.0,
+    "anova_stat": 1600.5564713989584,
+    "anova_p": 0.0,
+    "ttest_stat": 5.459244615331341,
+    "ttest_p": 4.838538334495158e-08,
+    "ml_r2": 0.2628654438486866,
+    "ml_rmse": 13042.017371035185,
+    "top_features": {
+        "Category_Electronics": 0.42227669396279005,
+        "Quantity": 0.3440739062700951,
+        "Age": 0.10504309448183369,
+        "Discount": 0.05010153396344723
+    }
+}
