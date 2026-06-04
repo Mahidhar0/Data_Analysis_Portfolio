@@ -1,4 +1,4 @@
-# 📊 Advanced Data Science & Analysis Portfolio
+# Advanced Data Science & Analysis Portfolio
 **An End-to-End Analytics & Predictive Modeling Portfolio across 5 Core Industry Domains**
 
 Welcome to my Data Science and Analysis Portfolio. This repository compiles five distinct analytics projects from diverse business domains, showcasing advanced data manipulation with `pandas`, rigorous statistical hypothesis testing, machine learning pipelines, and high-fidelity data visualizations.
@@ -7,7 +7,7 @@ Additionally, this portfolio features a **Premium Interactive Web Dashboard** to
 
 ---
 
-## 📈 Portfolio At-A-Glance
+## Portfolio At-A-Glance
 * **Total Domains Analyzed:** 5 (Business Sales, Healthcare clinical metrics, Sports tactical stats, Quantitative stock markets, E-commerce shopper funnels)
 * **Datasets Volume:** 5,200,000+ records analyzed in aggregate
 * **Interactive Dashboard:** Premium dark-mode glassmorphic interface with live Chart.js widgets.
@@ -17,7 +17,7 @@ Additionally, this portfolio features a **Premium Interactive Web Dashboard** to
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 The project is organized in a highly structured, self-documenting directory layout:
 
 ```
@@ -75,7 +75,7 @@ data_analysis_portfolio/
 
 ---
 
-## 🏪 Domain Project Summaries
+## Domain Project Summaries
 
 ### 1. Project 1: Retail Sales & Operations Analysis
 * **Goal:** Evaluate retail transaction values, weekly/monthly seasonalities, product categories, and buyer demographics.
@@ -109,7 +109,7 @@ data_analysis_portfolio/
 
 ---
 
-## 🚀 Quick Start Guide
+## Quick Start Guide
 
 ### 1. Environment Setup
 Install the necessary Python package dependencies using:
